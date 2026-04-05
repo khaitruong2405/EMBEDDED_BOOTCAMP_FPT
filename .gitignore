@@ -1,0 +1,11 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+*.bin
+*.elf
+*.hex
+
+# VS Code
+.vscode/
+*.code-workspace
