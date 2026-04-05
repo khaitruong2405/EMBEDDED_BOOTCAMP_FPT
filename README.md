@@ -3,7 +3,7 @@
 Bài tập thực hành pattern `Table` trong Embedded C.
 
 ## Cấu trúc thư mục
-
+```
 CMD_LINE_TABLE_PATTERN/
 |- include/
 | |- cmd_line.h
@@ -15,7 +15,7 @@ CMD_LINE_TABLE_PATTERN/
 |- test_cmd_line.c
 |- main_test.c
 `- README.md
-
+```
 ## Bai 1 - Unit test cho `cmd_line.c`
 
 File sử dụng:
@@ -40,6 +40,7 @@ Nội dung kiểm tra:
 - lệnh quá dài
 
 Kết quả:
+```text
 === UNIT TEST CMD_LINE (Pattern Table) ===
 
 [CMD] Hello executed! argv = hello world 123
@@ -51,7 +52,7 @@ Test 5 passed: NULL table
 Test 6 passed: long command
 
 === ALL TESTS PASSED ==
-
+```
 ## Bai 2 - Tự viết command parser
 
 File sử dụng:
@@ -75,6 +76,7 @@ Chức năng chính:
 - trả về mã trạng thái phù hợp
 
 Kết quả:
+```text
 === TEST MY COMMAND TABLE ===
 
 [HELLO] input: hello bootcamp
@@ -88,3 +90,4 @@ Test 4 passed: unknown command
 Test 5 passed: long command
 
 === ALL TESTS PASSED ===
+```
